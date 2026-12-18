@@ -1,0 +1,8 @@
+name: visor-facturas-local
+region: nyc
+static_sites:
+- name: visor
+  git:
+    branch: main
+    repo_clone_url: https://github.com/arianvaldiviesoext-gif/visor-facturas-local.git
+  output_dir: /
